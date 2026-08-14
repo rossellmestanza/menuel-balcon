@@ -1,0 +1,260 @@
+.checkout-progress {
+  display: flex;
+  gap: 0.45rem;
+  margin-bottom: 1rem;
+}
+
+.checkout-progress span {
+  flex: 1;
+  height: 6px;
+  border-radius: 999px;
+  background: rgba(255, 253, 248, 0.12);
+  font-size: 0;
+  transition: background 0.25s ease;
+}
+
+.checkout-progress span.on {
+  background: linear-gradient(90deg, var(--orange), var(--cheese));
+}
+
+.lead {
+  margin: 0 0 0.35rem;
+  font-size: 1.05rem;
+  font-weight: 700;
+}
+
+.choice-grid {
+  display: grid;
+  gap: 0.75rem;
+}
+
+.choice-card {
+  text-align: left;
+  border: 1px solid rgba(255, 253, 248, 0.12);
+  background: rgba(255, 253, 248, 0.04);
+  color: inherit;
+  border-radius: 16px;
+  padding: 1rem 1.05rem;
+  cursor: pointer;
+  display: grid;
+  gap: 0.3rem;
+  transition: border-color 0.2s ease, background 0.2s ease, transform 0.15s ease;
+}
+
+.choice-card strong {
+  font-family: var(--font-display);
+  font-size: 1.15rem;
+}
+
+.choice-card span {
+  font-size: 0.85rem;
+  color: rgba(255, 253, 248, 0.65);
+}
+
+.choice-card.active {
+  border-color: var(--orange);
+  background: rgba(255, 75, 0, 0.14);
+}
+
+.choice-card:active {
+  transform: scale(0.985);
+}
+
+.form-grid {
+  display: grid;
+  gap: 0.9rem;
+}
+
+.form-grid label,
+.cash-field {
+  display: grid;
+  gap: 0.4rem;
+}
+
+.form-grid label span,
+.cash-field span {
+  font-size: 0.85rem;
+  font-weight: 700;
+}
+
+.form-grid input,
+.form-grid textarea,
+.cash-field input {
+  width: 100%;
+  border-radius: 14px;
+  border: 1px solid rgba(255, 253, 248, 0.12);
+  background: rgba(255, 253, 248, 0.05);
+  color: var(--warm-white);
+  padding: 0.8rem 1rem;
+  font: inherit;
+  outline: none;
+}
+
+.form-grid input:focus,
+.form-grid textarea:focus,
+.cash-field input:focus {
+  border-color: var(--orange);
+}
+
+.field-error {
+  color: #ff8a8a;
+  font-size: 0.78rem;
+  font-style: normal;
+  margin: 0;
+}
+
+.change-hint {
+  margin: 0;
+  font-size: 0.9rem;
+  color: rgba(255, 253, 248, 0.8);
+}
+
+.change-hint strong {
+  color: var(--cheese);
+}
+
+.mini-totals {
+  margin-top: 0.5rem;
+  display: grid;
+  gap: 0.45rem;
+  padding: 0.9rem 1rem;
+  border-radius: 14px;
+  background: rgba(74, 36, 21, 0.4);
+  border: 1px solid rgba(245, 166, 35, 0.2);
+}
+
+.mini-totals > div {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.92rem;
+}
+
+.mini-totals .total {
+  padding-top: 0.45rem;
+  border-top: 1px solid rgba(255, 253, 248, 0.1);
+  font-size: 1.05rem;
+}
+
+.mini-totals strong {
+  color: var(--cheese);
+}
+
+.summary-box {
+  display: grid;
+  gap: 1rem;
+}
+
+.summary-block h3 {
+  margin: 0 0 0.35rem;
+  font-size: 0.78rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--cheese);
+}
+
+.summary-block p {
+  margin: 0.15rem 0;
+  color: rgba(255, 253, 248, 0.85);
+}
+
+.summary-block ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 0.65rem;
+}
+
+.summary-block li {
+  display: flex;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding: 0.7rem 0.8rem;
+  border-radius: 12px;
+  background: rgba(255, 253, 248, 0.04);
+}
+
+.summary-block li strong {
+  display: block;
+}
+
+.summary-block li span {
+  display: block;
+  margin-top: 0.2rem;
+  font-size: 0.75rem;
+  color: rgba(255, 253, 248, 0.6);
+}
+
+.summary-block li em {
+  font-style: normal;
+  color: var(--cheese);
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.checkout-actions {
+  display: grid;
+  grid-template-columns: 1fr 1.4fr;
+  gap: 0.65rem;
+  margin-top: 1.35rem;
+}
+
+.btn-whatsapp {
+  background: #25d366;
+  color: #062814;
+  border: none;
+  border-radius: 14px;
+  padding: 0.9rem 1rem;
+  font: inherit;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.btn-whatsapp:hover {
+  filter: brightness(1.05);
+}
+
+.sent-box {
+  text-align: center;
+  display: grid;
+  gap: 0.85rem;
+  justify-items: center;
+  padding-top: 2rem;
+}
+
+.sent-box h2 {
+  margin: 0;
+  font-family: var(--font-display);
+}
+
+.sent-box p {
+  margin: 0;
+  color: rgba(255, 253, 248, 0.7);
+  max-width: 32ch;
+}
+
+@media (min-width: 720px) {
+  .checkout-page .section {
+    max-width: 640px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .choice-grid {
+    gap: 0.9rem;
+  }
+
+  .checkout-actions {
+    grid-template-columns: 160px 1fr;
+  }
+}
+
+@media (min-width: 1024px) {
+  .checkout-page .section {
+    max-width: 720px;
+  }
+
+  .summary-box {
+    gap: 1.15rem;
+  }
+}

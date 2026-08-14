@@ -1,0 +1,51 @@
+.menu-page .count-pill {
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: var(--carbon);
+  background: var(--cheese);
+  min-width: 1.5rem;
+  height: 1.5rem;
+  padding: 0 0.45rem;
+  border-radius: 999px;
+  display: grid;
+  place-items: center;
+}
+
+.menu-page .categories-scroll {
+  display: flex;
+  gap: 0.55rem;
+  overflow-x: auto;
+  padding-bottom: 0.35rem;
+  scrollbar-width: none;
+}
+
+.menu-page .categories-scroll::-webkit-scrollbar {
+  display: none;
+}
+
+.menu-page .categories-scroll button {
+  flex: 0 0 auto;
+  border: 1px solid rgba(255, 253, 248, 0.12);
+  background: rgba(255, 253, 248, 0.05);
+  color: var(--warm-white);
+  border-radius: 999px;
+  padding: 0.55rem 0.95rem;
+  font: inherit;
+  font-size: 0.85rem;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.menu-page .categories-scroll button.active {
+  background: var(--orange);
+  border-color: var(--orange);
+}
+
+@media (min-width: 720px) {
+  .menu-page .categories-scroll {
+    gap: 0.7rem;
+    flex-wrap: wrap;
+    overflow: visible;
+  }
+}

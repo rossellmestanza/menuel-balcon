@@ -1,0 +1,52 @@
+{
+  "id": "/",
+  "name": "El Balcón | Pollos y parrillas",
+  "short_name": "El Balcón",
+  "description": "Delicioso pollo a la brasa horneado en carbón y leña. Parrillas, hamburguesas, piqueos, combos y bebidas.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#101010",
+  "theme_color": "#FF4B00",
+  "lang": "es-PE",
+  "orientation": "portrait-primary",
+  "categories": ["food", "shopping"],
+  "icons": [
+    {
+      "src": "/images/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/images/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/images/icons/icon-maskable-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "/images/icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Ver carta",
+      "short_name": "Carta",
+      "url": "/menu"
+    },
+    {
+      "name": "Mi pedido",
+      "short_name": "Pedido",
+      "url": "/carrito"
+    }
+  ]
+}

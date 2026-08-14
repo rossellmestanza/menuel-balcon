@@ -1,0 +1,226 @@
+.product-detail__media {
+  position: relative;
+  margin: 0 -1rem;
+  width: calc(100% + 2rem);
+  aspect-ratio: 1 / 1;
+  max-height: 420px;
+  overflow: hidden;
+  background: #1a120f;
+}
+
+.product-detail__media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  animation: fadeUp 0.55s ease both;
+}
+
+.back-chip {
+  position: absolute;
+  top: 1rem;
+  left: 1rem;
+  border: none;
+  border-radius: 999px;
+  padding: 0.45rem 0.85rem;
+  background: rgba(16, 16, 16, 0.78);
+  color: var(--warm-white);
+  font: inherit;
+  font-size: 0.85rem;
+  font-weight: 600;
+  cursor: pointer;
+  backdrop-filter: blur(8px);
+}
+
+.product-detail__title {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+
+.product-detail__title h1 {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: 1.85rem;
+  line-height: 1.05;
+}
+
+.product-detail__title span {
+  flex: 0 0 auto;
+  font-size: 0.72rem;
+  font-weight: 700;
+  padding: 0.35rem 0.55rem;
+  border-radius: 8px;
+}
+
+.product-detail__title span.ok {
+  background: rgba(245, 166, 35, 0.18);
+  color: var(--cheese);
+}
+
+.product-detail__title span.off {
+  background: rgba(255, 80, 80, 0.18);
+  color: #ff8a8a;
+}
+
+.product-detail__desc {
+  margin: 0.65rem 0 0;
+  color: rgba(255, 253, 248, 0.72);
+  line-height: 1.45;
+}
+
+.product-detail__price {
+  display: inline-block;
+  margin-top: 0.85rem;
+  color: var(--cheese);
+  font-size: 1.35rem;
+}
+
+.qty-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 1.25rem;
+}
+
+.qty-control {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  background: rgba(255, 253, 248, 0.06);
+  border-radius: 12px;
+  padding: 0.25rem;
+}
+
+.qty-control button {
+  width: 36px;
+  height: 36px;
+  border: none;
+  border-radius: 10px;
+  background: var(--orange);
+  color: var(--warm-white);
+  font-size: 1.2rem;
+  cursor: pointer;
+}
+
+.qty-control em {
+  font-style: normal;
+  min-width: 2rem;
+  text-align: center;
+  font-weight: 700;
+}
+
+.extras {
+  margin: 1.25rem 0 0;
+  padding: 0;
+  border: none;
+  display: grid;
+  gap: 0.55rem;
+}
+
+.extras legend {
+  font-weight: 700;
+  margin-bottom: 0.35rem;
+}
+
+.extras label {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+  gap: 0.65rem;
+  padding: 0.75rem 0.85rem;
+  border-radius: 12px;
+  background: rgba(255, 253, 248, 0.04);
+  border: 1px solid rgba(255, 253, 248, 0.08);
+  cursor: pointer;
+}
+
+.extras label.checked {
+  border-color: var(--orange);
+  background: rgba(255, 75, 0, 0.12);
+}
+
+.extras label strong {
+  color: var(--cheese);
+  font-size: 0.85rem;
+}
+
+.notes-field {
+  display: grid;
+  gap: 0.45rem;
+  margin-top: 1.15rem;
+}
+
+.notes-field span {
+  font-weight: 700;
+  font-size: 0.9rem;
+}
+
+.notes-field textarea {
+  width: 100%;
+  border-radius: 14px;
+  border: 1px solid rgba(255, 253, 248, 0.12);
+  background: rgba(255, 253, 248, 0.05);
+  color: var(--warm-white);
+  padding: 0.85rem 1rem;
+  font: inherit;
+  resize: vertical;
+  outline: none;
+}
+
+.notes-field textarea:focus {
+  border-color: var(--orange);
+}
+
+.product-detail__summary {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 1.15rem 0;
+  padding: 0.85rem 1rem;
+  border-radius: 14px;
+  background: rgba(74, 36, 21, 0.45);
+  border: 1px solid rgba(245, 166, 35, 0.22);
+}
+
+.product-detail__summary strong {
+  color: var(--cheese);
+  font-size: 1.15rem;
+}
+
+@media (min-width: 720px) {
+  .product-detail__media {
+    margin: 0 -1.5rem;
+    width: calc(100% + 3rem);
+    max-height: 480px;
+    aspect-ratio: 16 / 9;
+  }
+}
+
+@media (min-width: 1024px) {
+  .product-detail {
+    display: grid;
+    grid-template-columns: 1.05fr 0.95fr;
+    gap: 0 1.5rem;
+    align-items: start;
+  }
+
+  .product-detail > .app-header {
+    grid-column: 1 / -1;
+  }
+
+  .product-detail__media {
+    margin: 1.35rem 0 0;
+    width: 100%;
+    max-height: none;
+    aspect-ratio: 1 / 1;
+    border-radius: 22px;
+    overflow: hidden;
+  }
+
+  .product-detail__body.section {
+    margin-top: 1.35rem;
+    position: sticky;
+    top: 6.5rem;
+  }
+}

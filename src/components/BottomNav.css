@@ -1,0 +1,76 @@
+.bottom-nav {
+  position: fixed;
+  left: 50%;
+  bottom: 0;
+  transform: translateX(-50%);
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 0.25rem;
+  padding: 0.55rem 0.5rem calc(0.55rem + env(safe-area-inset-bottom));
+  background: rgba(16, 16, 16, 0.96);
+  border-top: 1px solid rgba(255, 75, 0, 0.28);
+  backdrop-filter: blur(14px);
+  z-index: 50;
+}
+
+.bottom-nav a {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.15rem;
+  text-decoration: none;
+  color: rgba(255, 253, 248, 0.55);
+  font-size: 0.68rem;
+  font-weight: 600;
+  padding: 0.35rem 0.2rem;
+  border-radius: 12px;
+  transition: color 0.2s ease, background 0.2s ease;
+}
+
+.bottom-nav a span {
+  font-size: 1.05rem;
+  line-height: 1;
+}
+
+.bottom-nav a.active,
+.bottom-nav a:hover {
+  color: var(--warm-white);
+  background: rgba(255, 75, 0, 0.18);
+}
+
+.bottom-nav a i {
+  position: absolute;
+  top: 2px;
+  right: calc(50% - 22px);
+  min-width: 16px;
+  height: 16px;
+  padding: 0 4px;
+  border-radius: 999px;
+  background: var(--cheese);
+  color: var(--carbon);
+  font-style: normal;
+  font-size: 0.62rem;
+  font-weight: 800;
+  display: grid;
+  place-items: center;
+}
+
+@media (min-width: 720px) {
+  .bottom-nav {
+    padding: 0.65rem 1rem calc(0.65rem + env(safe-area-inset-bottom));
+  }
+
+  .bottom-nav a {
+    font-size: 0.75rem;
+    flex-direction: row;
+    justify-content: center;
+    gap: 0.45rem;
+    padding: 0.65rem 0.5rem;
+  }
+
+  .bottom-nav a span {
+    font-size: 1rem;
+  }
+}
